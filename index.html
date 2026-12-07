@@ -258,6 +258,14 @@
     a.card:focus-visible { outline: 2px solid var(--aer-blue); outline-offset: 3px; }
     .card.tof { --glow: rgba(169, 155, 240, 0.22); }
     .card.fav { --glow: rgba(232, 194, 122, 0.16); }
+    .card.hollow { --glow: rgba(140, 196, 160, 0.18); grid-column: 1 / -1; }
+    .card.hollow::after { width: 420px; height: 420px; right: -120px; bottom: -220px; }
+    .card.hollow p { max-width: 60ch; }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+    .new-tag {
+      font: 400 0.72rem Jost, Arial, sans-serif; letter-spacing: 0.18em; text-transform: uppercase;
+      color: #0A0F14; background: #A8D8B9; padding: 4px 10px; border-radius: 999px;
+    }
     .glyph {
       width: 56px; height: 56px; margin-bottom: 20px; border-radius: 14px;
       display: grid; place-items: center;
@@ -265,6 +273,7 @@
     }
     .tof .glyph { background: linear-gradient(135deg, #2b2160, #6a4fc9); color: #EDE7FF; }
     .fav .glyph { background: linear-gradient(135deg, #5a3b12, #E8C27A); color: #FFF6E3; }
+    .hollow .glyph { background: linear-gradient(135deg, #0f2a22, #4e7d68); color: #E6F2EA; }
     .card h3 { margin: 0 0 6px; font: 400 1.35rem Jost, Arial, sans-serif; letter-spacing: 0.04em; }
     .card p { flex: 1; margin: 0 0 24px; color: #C3D2DE; font-size: 0.95rem; }
     .card-foot {
@@ -350,6 +359,15 @@
       <hr class="rule">
       <p class="lead">Side projects where we try ideas, ship fast and have fun.</p>
       <div class="cards">
+        <div class="card hollow">
+          <div class="card-head">
+            <div class="glyph" aria-hidden="true">☾</div>
+            <span class="new-tag">New</span>
+          </div>
+          <h3>The Hollow</h3>
+          <p>A grim folk-horror survival game for the browser. Strangers share one village trapped in the mist, each with a few actions a day. The moon decides what comes at night, and every morning you learn who made it. Outside the walls, other players hunt as vampires, wolves and the witches of the wood.</p>
+          <div class="card-foot"><span class="badge soon">In development</span><span class="later">Coming soon</span></div>
+        </div>
         <a class="card tof" href="https://threadsoffate.aerdryn.com" target="_blank" rel="noopener">
           <div class="glyph" aria-hidden="true">⟡</div>
           <h3>Threads of Fate</h3>
