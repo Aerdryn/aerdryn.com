@@ -174,6 +174,9 @@
       border-color: var(--aer-blue);
     }
     .button:focus-visible { outline: 2px solid var(--aer-blue); outline-offset: 3px; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 16px; }
+    .button.primary { background: rgba(92, 200, 245, 0.14); border-color: var(--aer-blue); }
+    .button.primary:hover, .button.primary:focus-visible { background: rgba(92, 200, 245, 0.24); }
 
     #building, #playground, #contact { border-top: 1px solid rgba(230, 236, 242, 0.08); }
     section.content.wide { max-width: 920px; }
@@ -349,7 +352,10 @@
           <li>Front desk to follow-up</li>
           <li>Secure cloud</li>
         </ul>
-        <a class="button" href="mailto:hello@aerdryn.com?subject=Practice%20management%20system">Ask about early access</a>
+        <div class="actions">
+          <a class="button primary" href="/airsync-nexus/">Explore the features</a>
+          <a class="button" href="mailto:hello@aerdryn.com?subject=Practice%20management%20system">Ask about early access</a>
+        </div>
         <p class="partner-line">Developed in partnership with AirSync · Airway, Sleep &amp; Bio Rejuvenation</p>
       </div>
     </section>
