@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AirSync Nexus Features | Practice Management System by AERDRYN</title>
-  <meta name="description" content="AirSync Nexus by Aerdryn is a HIPAA-ready practice management system: scheduling, patient charts, progress notes, imaging, billing, trackers, a patient portal and more.">
+  <title>AirSync Nexus by Aerdryn | Practice Platform for Airway-Focused Dentistry</title>
+  <meta name="description" content="AirSync Nexus by Aerdryn is the all-in-one practice platform for airway-focused dentistry: airway and TMJ exams, multi-session treatment plans, CBCT in the chart, a built-in AI scribe, scheduling, billing and a patient portal.">
   <meta name="theme-color" content="#020d18">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aerdryn.com/airsync-nexus/">
   <meta property="og:site_name" content="AERDRYN">
-  <meta property="og:title" content="AirSync Nexus Features | Practice Management System by AERDRYN">
-  <meta property="og:description" content="Scheduling, patient charts, progress notes, imaging, billing, trackers and a patient portal, built with a partner clinic and HIPAA by design.">
+  <meta property="og:title" content="AirSync Nexus by Aerdryn | Practice Platform for Airway-Focused Dentistry">
+  <meta property="og:description" content="Built for airway, from exam to billing: airway and TMJ exams, multi-session plans, CBCT in the chart and an AI scribe that drafts your chart note for you to review and sign.">
   <meta property="og:image" content="https://aerdryn.com/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AirSync Nexus Features | Practice Management System by AERDRYN">
-  <meta name="twitter:description" content="Scheduling, patient charts, progress notes, imaging, billing, trackers and a patient portal, built with a partner clinic and HIPAA by design.">
+  <meta name="twitter:title" content="AirSync Nexus by Aerdryn | Practice Platform for Airway-Focused Dentistry">
+  <meta name="twitter:description" content="Built for airway, from exam to billing: airway and TMJ exams, multi-session plans, CBCT in the chart and an AI scribe that drafts your chart note for you to review and sign.">
   <meta name="twitter:image" content="https://aerdryn.com/assets/og-image.jpg">
 
   <script type="application/ld+json">
@@ -33,7 +33,7 @@
     "applicationSubCategory": "Practice management system",
     "operatingSystem": "Web",
     "url": "https://aerdryn.com/airsync-nexus/",
-    "description": "A HIPAA-ready practice management system: scheduling, patient charts, progress notes, imaging, billing, trackers and a patient portal.",
+    "description": "A practice management system and dental record for airway, sleep, TMJ and orthodontic practices: airway exams, multi-session treatment plans, CBCT in the chart, scheduling, billing and a patient portal.",
     "publisher": { "@id": "https://aerdryn.com/#organization" }
   }
   </script>
@@ -185,6 +185,53 @@
     .integrations li span { display: block; color: var(--muted); font-size: 0.8rem; }
     .integrations li.more { border-style: dashed; color: var(--muted); font-style: italic; }
 
+    /* ---- Comparison ---- */
+    .compare { max-width: 1040px; margin: 0 auto; padding: 24px 16px 32px; }
+    .compare-head { text-align: center; margin-bottom: 28px; }
+    .compare-head p { color: #C3D2DE; margin: 12px auto 0; max-width: 60ch; }
+    .compare-table {
+      width: 100%;
+      border-collapse: separate; border-spacing: 0;
+      border-radius: 16px; overflow: hidden;
+      border: 1px solid rgba(230, 236, 242, 0.08);
+      background: #061826;
+      font-size: 0.95rem;
+    }
+    .compare-note { margin: 12px 4px 0; color: var(--muted); font-size: 0.8rem; }
+    .compare-table th, .compare-table td {
+      padding: 14px 20px; text-align: left; vertical-align: top;
+      border-top: 1px solid rgba(230, 236, 242, 0.06);
+    }
+    .compare-table thead th {
+      border-top: 0;
+      font: 400 0.8rem Jost, Arial, sans-serif; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--muted);
+    }
+    .compare-table thead th.nexus { color: var(--aer-blue); }
+    .compare-table tbody th { font: 400 1rem/1.4 Jost, Arial, sans-serif; color: var(--cloud); width: 22%; }
+    .compare-table td.basic { color: var(--muted); width: 32%; }
+    .compare-table td.nexus {
+      color: var(--cloud);
+      background: linear-gradient(90deg, rgba(92, 200, 245, 0.07), rgba(92, 200, 245, 0.02));
+    }
+    @media (max-width: 640px) {
+      .compare-table, .compare-table tbody, .compare-table tr, .compare-table th, .compare-table td,
+      .compare-table tbody th, .compare-table td.basic { display: block; width: auto; }
+      .compare-table thead { display: none; }
+      .compare-table tbody tr { border-top: 1px solid rgba(230, 236, 242, 0.08); padding: 6px 0; }
+      .compare-table tbody tr:first-child { border-top: 0; }
+      .compare-table th, .compare-table td { border-top: 0; padding: 6px 18px; }
+      .compare-table tbody th { padding-top: 14px; }
+      .compare-table td::before {
+        display: block;
+        font: 400 0.7rem Jost, Arial, sans-serif; letter-spacing: 0.16em; text-transform: uppercase;
+        color: var(--muted);
+      }
+      .compare-table td.basic::before { content: "Basic system"; }
+      .compare-table td.nexus::before { content: "AirSync Nexus"; color: var(--aer-blue); }
+      .compare-table td.nexus { margin: 0 10px 12px; border-radius: 10px; padding: 10px 12px; }
+    }
+
     /* ---- Call to action ---- */
     .cta {
       max-width: 720px;
@@ -215,6 +262,7 @@
       background: rgba(92, 200, 245, 0.12);
       border-color: var(--aer-blue);
     }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     a:focus-visible { outline: 2px solid var(--aer-blue); outline-offset: 3px; }
     .partner-line { margin: 24px 0 0; font-size: 0.85rem; color: var(--muted); }
 
@@ -242,16 +290,17 @@
 
   <main>
     <section class="intro">
-      <span class="badge">Practice management · Private pilot</span>
+      <span class="badge">Practice management · Early access</span>
       <div><span class="logo-plate"><img src="/assets/airsync-nexus-logo.png" width="640" height="379"
            alt="AirSync Nexus logo"></span></div>
-      <h1>Everything a practice runs on, in one place</h1>
+      <h1>The all-in-one practice platform for airway-focused dentistry, with a built-in AI scribe</h1>
       <p class="lead">
-        AirSync Nexus by Aerdryn is a practice management system built hand in hand with a working clinic.
-        It covers the whole day, from the first inquiry to the signed note and the paid invoice,
-        with privacy and HIPAA compliance built in from the start.
+        AirSync Nexus by Aerdryn is built for airway, from exam to billing: TMJ, tongue-tie, nasal breathing
+        and posture exams, multi-session treatment, CBCT in the chart, and the schedule, billing and patient
+        portal around them. It drafts your chart note from the visit; you review and sign.
       </p>
       <ul class="jump" aria-label="Feature areas">
+        <li><a href="#compare">Compared</a></li>
         <li><a href="#schedule">Schedule</a></li>
         <li><a href="#patients">Patients</a></li>
         <li><a href="#clinical">Clinical</a></li>
@@ -265,15 +314,39 @@
       </ul>
     </section>
 
+    <section class="compare" id="compare" aria-labelledby="compare-title">
+      <div class="compare-head">
+        <h2 id="compare-title">Basic practice management or AirSync Nexus</h2>
+        <p>What changes when the system is built around airway care, compared with the entry plan of a general dental practice management system.</p>
+      </div>
+      <table class="compare-table">
+        <thead>
+          <tr><th scope="col"><span class="visually-hidden">Area</span></th><th scope="col">Basic system</th><th scope="col" class="nexus">AirSync Nexus</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Airway care</th><td class="basic">General dental charting</td><td class="nexus">Exams for TMJ, tongue-tie, nasal breathing and posture, compared over time</td></tr>
+          <tr><th scope="row">Treatment</th><td class="basic">Treatment plans listed by procedure</td><td class="nexus">Multi-session plans that show where each patient stands, such as session 3 of 6</td></tr>
+          <tr><th scope="row">Case presentation</th><td class="basic">Varies, often a printed estimate</td><td class="nexus">Present on screen, then sign the plan and estimate online or in the office</td></tr>
+          <tr><th scope="row">3D imaging</th><td class="basic">Often viewed in separate software</td><td class="nexus">CBCT and 3D scans open in the patient's chart</td></tr>
+          <tr><th scope="row">Chart notes</th><td class="basic">Typed from templates; AI drafting is often a higher plan or add-on</td><td class="nexus">Drafted from the visit by the built-in AI scribe; you review each part and sign</td></tr>
+          <tr><th scope="row">Patient summaries</th><td class="basic">Usually written by staff</td><td class="nexus">Drafted by AI from the signed note, reviewed by the provider</td></tr>
+          <tr><th scope="row">Follow-up tasks</th><td class="basic">Typed in</td><td class="nexus">Spoken as a memo, then reviewed before they are created</td></tr>
+          <tr><th scope="row">Outside providers</th><td class="basic">Often shared by email or fax</td><td class="nexus">Secure access that expires, with every view recorded</td></tr>
+          <tr><th scope="row">Automatic messages</th><td class="basic">Sent on a schedule</td><td class="nexus">Sent on a schedule, or held for your approval</td></tr>
+        </tbody>
+      </table>
+      <p class="compare-note">"Basic" describes what we commonly see in the entry plans of general dental systems as of December 2026, not any one product. Many systems offer more in higher plans or add-ons.</p>
+    </section>
+
     <div class="groups">
       <section class="group" id="schedule">
         <div class="group-head"><span class="num">01</span><h2>Schedule &amp; front desk</h2></div>
         <p>A calendar shaped around providers, rooms and equipment, and an appointment window that walks each visit from booking to check-out.</p>
         <ul class="features">
           <li><h3>Day, week and month views</h3><p>See every provider, room and piece of equipment at a glance. Drag and drop to reschedule.</p></li>
-          <li><h3>Find a slot</h3><p>Find the next open time in seconds, and book a whole family at once.</p></li>
+          <li><h3>Find a slot</h3><p>Find the next open time, and book a whole family at once.</p></li>
           <li><h3>Every visit, step by step</h3><p>From booked to checked out, always know what comes next.</p></li>
-          <li><h3>Check-out that books the next visit</h3><p>Collect payment and book the follow-up before the patient walks out.</p></li>
+          <li><h3>Check-out that books the next visit</h3><p>Record payment and book the follow-up before the patient walks out.</p></li>
           <li><h3>Cancellations and no-shows</h3><p>Reschedule in a click and apply your no-show policy consistently.</p></li>
           <li><h3>Start of day</h3><p>A morning briefing with everything your team needs to start the day right.</p></li>
         </ul>
@@ -294,17 +367,19 @@
 
       <section class="group" id="clinical">
         <div class="group-head"><span class="num">03</span><h2>Clinical</h2></div>
-        <p>Notes, exams, imaging and treatment plans designed with clinicians, for airway, sleep and dental care.</p>
+        <p>Notes, exams, imaging and treatment plans designed with clinicians, for airway, sleep, TMJ and dental care.</p>
         <ul class="features">
-          <li><h3>Treatment plans</h3><p>Plan care in stages, show the cost up front and book every session from the plan.</p></li>
-          <li><h3>Case presentation</h3><p>Present treatment beautifully and get it signed in the office or from home.</p></li>
-          <li><h3>Progress notes</h3><p>Write notes faster with templates, and sign them in a click.</p></li>
-          <li><h3>Exams</h3><p>Record exams on an interactive tooth chart and compare results over time.</p></li>
-          <li><h3>Imaging</h3><p>Photos, X-rays, CBCT and 3D scans in one place, side by side.</p></li>
-          <li><h3>X-ray capture</h3><p>X-rays land in the right chart automatically.</p></li>
-          <li><h3>Forms and documents</h3><p>Patients fill in and sign forms from their phone, before they even arrive.</p></li>
-          <li><h3>AI summaries and voice tasks</h3><p>Get a patient's story in seconds, and turn a quick voice memo into tasks.</p></li>
-          <li><h3>Labs and referrals</h3><p>Send cases to labs securely and keep every referral on track.</p></li>
+          <li><h3>Multi-session treatment</h3><p>Plan care in stages, from active sessions to maintenance, and see where each patient stands: session 3 of 6.</p></li>
+          <li><h3>Case presentation</h3><p>Present the plan on screen, then have the plan and estimate signed in the office or from home.</p></li>
+          <li><h3>Progress notes</h3><p>Note templates for your visit types, signed and kept with every version.</p></li>
+          <li><h3>Airway and dental exams</h3><p>Tooth and perio charting, plus TMJ, tongue-tie, nasal breathing, posture and facial exams, compared over time.</p></li>
+          <li><h3>Imaging</h3><p>Photos and X-rays in one place, with guided photo series and side-by-side comparison.</p></li>
+          <li><h3>CBCT and 3D scans</h3><p>Open CBCT scans and 3D models right in the patient's chart.</p></li>
+          <li><h3>X-ray capture</h3><p>X-rays exported by your imaging software land in the right chart.</p></li>
+          <li><h3>Forms and consents</h3><p>Patients fill in and sign forms from their phone before they arrive, and staff review the answers.</p></li>
+          <li><h3>AI scribe</h3><p>Record the visit and get a draft chart note. You review it part by part, then sign.</p></li>
+          <li><h3>AI drafts, you review</h3><p>AI drafts the patient's visit summary and summarizes email threads. Say a quick memo and it proposes tasks. Nothing is saved until a person reviews it.</p></li>
+          <li><h3>Labs and e-prescribing</h3><p>Track lab cases from package to quality check, and open e-prescribing from the chart.</p></li>
         </ul>
       </section>
 
@@ -313,11 +388,11 @@
         <p>A ledger you can trust: every entry kept, corrections made by reversal, and approvals where they matter.</p>
         <ul class="features">
           <li><h3>Patient ledger</h3><p>A clear, reliable account for every patient and family, with prepaid credit built in.</p></li>
-          <li><h3>Easy payments</h3><p>Take payments in person, by link or by QR code, and keep cards on file securely.</p></li>
+          <li><h3>Easy payments</h3><p>Take payments in person, by link or by QR code, keep cards on file securely, and close out the day with an end-of-day report.</p></li>
           <li><h3>Insurance and eligibility</h3><p>Check coverage before the visit, not after.</p></li>
-          <li><h3>Invoices and claims</h3><p>Create professional invoices and claims in a few clicks.</p></li>
+          <li><h3>Claims, invoices and superbills</h3><p>Send electronic dental claims with attachments, post remittances to the ledger, and create invoices and superbills.</p></li>
           <li><h3>Procedure codes</h3><p>Your services and fees, set up once and used everywhere.</p></li>
-          <li><h3>Reports</h3><p>See how your practice is doing, and get reports delivered to your inbox.</p></li>
+          <li><h3>Reports</h3><p>About 20 reports on your practice, saved and emailed to you on a schedule.</p></li>
         </ul>
       </section>
 
@@ -327,8 +402,8 @@
         <ul class="features">
           <li><h3>Trackers</h3><p>Follow every inquiry, lab case and superbill step by step, so nothing falls through the cracks.</p></li>
           <li><h3>Tasks and notifications</h3><p>One to-do list for the whole team, so nothing gets forgotten.</p></li>
-          <li><h3>Automations</h3><p>Let routine follow-ups and messages happen on their own.</p></li>
-          <li><h3>Loaner devices</h3><p>Always know which device is with which patient.</p></li>
+          <li><h3>Automations</h3><p>Let routine follow-ups and messages go out on their own, or wait for your approval.</p></li>
+          <li><h3>Loaned sleep devices</h3><p>Loans, signed agreements and return reminders, so you know which device is with which patient.</p></li>
           <li><h3>Time clock and timesheets</h3><p>Clock in, clock out and approve timesheets, no paper needed.</p></li>
           <li><h3>Practice setup</h3><p>Hours, rooms, equipment and templates, set up the way your practice works.</p></li>
         </ul>
@@ -338,7 +413,7 @@
         <div class="group-head"><span class="num">06</span><h2>Communication</h2></div>
         <p>Keep patients informed without leaving the chart, and keep a record of every exchange.</p>
         <ul class="features">
-          <li><h3>Appointment messages</h3><p>Automatic reminders that patients confirm in one tap.</p></li>
+          <li><h3>Appointment reminders</h3><p>Automatic reminders that patients confirm in one tap.</p></li>
           <li><h3>Texts and calls</h3><p>Text patients and see every call and voicemail right on their chart.</p></li>
           <li><h3>Templates</h3><p>Ready-made emails, texts and letters, personalized automatically.</p></li>
           <li><h3>Messages to approve</h3><p>Review important messages before they go out.</p></li>
@@ -354,7 +429,7 @@
           <li><h3>Appointments and visit summaries</h3><p>Patients see upcoming visits, confirm in one tap and read their visit summary.</p></li>
           <li><h3>Online booking</h3><p>Patients request appointments online; you approve in one click.</p></li>
           <li><h3>Forms, documents and billing</h3><p>Forms, documents and online payments, all in one secure place.</p></li>
-          <li><h3>Guardians and teens</h3><p>Parents manage their children's care from one account.</p></li>
+          <li><h3>Guardians and teens</h3><p>Parents switch between their children from one account; teens can have their own read-only access.</p></li>
         </ul>
       </section>
 
@@ -362,35 +437,36 @@
         <div class="group-head"><span class="num">08</span><h2>Care team providers</h2></div>
         <p>Work with outside specialists without email attachments.</p>
         <ul class="features">
-          <li><h3>Share a patient</h3><p>Share exactly what a specialist needs, for as long as they need it.</p></li>
+          <li><h3>Share a patient</h3><p>Share exactly what a specialist needs, with access that expires and every view recorded.</p></li>
           <li><h3>Provider portal</h3><p>Specialists see shared records and add their own notes, all in one secure place.</p></li>
           <li><h3>Provider directory</h3><p>Your referral network, organized and ready to use.</p></li>
         </ul>
       </section>
 
       <section class="group security" id="security">
-        <div class="group-head"><span class="num">09</span><h2>Security &amp; HIPAA</h2></div>
-        <p>Built for protected health information from day one. Aerdryn signs a Business Associate Agreement with each practice.</p>
+        <div class="group-head"><span class="num">09</span><h2>Security</h2></div>
+        <p>Designed from day one for the care of patient records.</p>
         <ul class="features">
           <li><h3>Strong sign-in</h3><p>Two-step verification for everyone, staff and patients alike.</p></li>
           <li><h3>Role-based access</h3><p>Each person sees only what their role allows.</p></li>
           <li><h3>Complete audit trail</h3><p>Know who looked at or changed a record, and when.</p></li>
           <li><h3>Encrypted and private</h3><p>Patient data is encrypted and kept away from the public internet.</p></li>
-          <li><h3>Backups and recovery</h3><p>Automatic backups, so your data is always safe.</p></li>
+          <li><h3>Backups</h3><p>Patient data is backed up automatically.</p></li>
           <li><h3>Nothing is lost</h3><p>Records are never deleted, and every change is kept.</p></li>
         </ul>
       </section>
 
       <section class="group" id="integrations">
         <div class="group-head"><span class="num">10</span><h2>Integrations</h2></div>
-        <p>Connected to the services practices already use. Each is switched on only once a BAA is in place.</p>
+        <p>Connected to services practices already use. More connections are on the way; ask us about yours.</p>
         <ul class="integrations">
           <li>Google Workspace<span>Sign-in, email, Meet</span></li>
           <li>Zoom<span>Video visits</span></li>
           <li>Stripe<span>Card and bank payments</span></li>
           <li>Spruce Health<span>Phone and texting</span></li>
-          <li>Stedi<span>Eligibility checks</span></li>
-          <li>Azure OpenAI<span>Private AI summaries</span></li>
+          <li>Stedi<span>Claims and eligibility</span></li>
+          <li>MDToolbox<span>E-prescribing from the chart</span></li>
+          <li>Azure OpenAI<span>Private AI scribe and summaries</span></li>
           <li>Website forms<span>Inquiries from your site</span></li>
           <li class="more">and more …<span>Ask us about yours</span></li>
         </ul>
@@ -399,7 +475,7 @@
 
     <section class="cta">
       <h2>Interested?</h2>
-      <p>AirSync Nexus is in a private pilot with our partner clinic. We're happy to show it to practices who'd like to be next.</p>
+      <p>AirSync Nexus is getting ready for its first practice, our partner clinic. We're happy to show it to airway-focused practices who'd like to be next.</p>
       <a class="button" href="mailto:hello@aerdryn.com?subject=AirSync%20Nexus">Ask about early access</a>
       <p class="partner-line">Developed in partnership with AirSync · Airway, Sleep &amp; Bio Rejuvenation</p>
     </section>
